@@ -1,0 +1,6 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+bank_app
